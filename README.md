@@ -54,3 +54,5 @@ Voice-controller-dog-game/
 Because browsers block local 3D models (`.glb` files) when opened directly, run it using a local server:
 1. Clone this repository:
    ```bash
+   git clone https://github.com/annikepo/voice-controller-dog-game.git
+   cd https://github.com/annikepo/voice-controller-dog-game.git
