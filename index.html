@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D Voice-Controlled Dog</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles/index.css">
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.5.0/model-viewer.min.js"></script>
+</head>
+<body>
+  <!-- Full-screen 3D Animated Shiba Inu (stationary camera, facing you) -->
+  <model-viewer
+    id="puppy-3d"
+    src="assets/puppy.glb"
+    skybox-image="https://modelviewer.dev/shared-assets/environments/spruit_sunrise_1k_HDR.hdr"
+    environment-image="https://modelviewer.dev/shared-assets/environments/spruit_sunrise_1k_HDR.hdr"
+    alt="3D Animated Puppy"
+    autoplay
+    camera-controls
+    touch-action="pan-y"
+    shadow-intensity="1.2"
+    camera-orbit="0deg 78deg 2.8m"
+    camera-target="0m 0.45m 0m">
+  </model-viewer>
+
+  <!-- Speech Bubble for Barking -->
+  <div id="bark-bubble" class="bark-bubble hidden">WOOF! 🐾</div>
+
+  <!-- Top Voice / Status HUD -->
+  <header class="game-hud-top">
+    <button id="start-btn" class="primary-btn">🎤 Enable Voice / Mic</button>
+    <div class="status-pill">
+     <p id="status">Say or tap: "Stop", "Small-jump", "Big-Jump", "Sit", "Attack", "Eating", "Walk", or "Death"</p> 
+    </div>
+  </header>
+
+  <!-- Bottom Action Buttons -->
+   
+  <nav class="game-hud-bottom action-buttons">
+   <button data-action="Stop">Stop</button>
+<button data-action="Small-jump">Small-jump</button>
+<button data-action="Big-Jump">Big-Jump</button>
+<button data-action="Sit">Sit</button>
+<button data-action="Attack">Attack</button>
+<button data-action="Eating">Eating</button>
+<button data-action="Walk">Walk</button>
+<button data-action="Death">Death</button> 
+  </nav>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
